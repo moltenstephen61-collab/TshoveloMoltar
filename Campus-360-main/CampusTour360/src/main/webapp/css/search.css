@@ -1,0 +1,113 @@
+/* CheesyMoeez */
+:root {
+  --regal-navy: hsla(214, 100%, 26%, 1);
+  --flag-red: hsla(353, 85%, 44%, 1);
+  --white: hsla(0, 0%, 100%, 1);
+  --black: hsla(0, 0%, 0%, 1);
+  --sunflower-gold: hsla(45, 85%, 49%, 1);
+
+  /* blur & style - use this */
+  --text: #ffffff;
+  --glass-bg: rgba(255, 255, 255, 0.25);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-blur: blur(6px);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+body {
+  background-image: url(../images/index-background-1.jpg);
+  background-size: cover;
+}
+
+/* header - use this */
+header {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 100;
+  padding: 12px 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  color: var(--text);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(-4px);
+}
+
+/* glassmorphism utility - use this */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: 1rem;
+}
+
+/* search */
+.search {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0.5rem 0.5rem;
+}
+
+.search-bar {
+  border: 0;
+  border-radius: 1rem;
+  padding: 1rem 10rem;
+  outline: 0;
+  text-align: center;
+}
+
+input[type="text"] {
+  color: #333;
+  font-size: 16px;
+}
+
+.submit-button {
+  color: var(--white);
+  background-color: var(--regal-navy);
+  /* top right bottom left */
+  padding: 15px 30px 15px 30px;
+  margin: 0.5rem;
+  border-radius: 1rem;
+  border-width: 0;
+  transition-duration: 500ms;
+}
+
+.submit-button:hover {
+  cursor: pointer;
+  background-color: var(--sunflower-gold);
+  /* float effect when hovering */
+  transform: scale(1.04);
+  box-shadow: 0 25px 30px rgba(0, 0, 0, 0.3);
+  filter: brightness(1.1);
+}

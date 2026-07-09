@@ -1,0 +1,194 @@
+/* CheesyMoeez */
+:root {
+  --regal-navy: hsla(214, 100%, 26%, 1);
+  --flag-red: hsla(353, 85%, 44%, 1);
+  --white: hsla(0, 0%, 100%, 1);
+  --black: hsla(0, 0%, 0%, 1);
+  --sunflower-gold: hsla(45, 85%, 49%, 1);
+
+  --text: #ffffff;
+  --glass-bg: rgba(255, 255, 255, 0.25);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-blur: blur(6px);
+}
+
+* {
+  /* general attributes */
+  margin: 0;
+  padding: 0;
+  font-family: "Trebuchet MS";
+}
+
+body {
+  /* background */
+  background:
+    linear-gradient(0deg, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+    url(../images/index-background-2.jpg);
+  background-size: cover;
+  overflow: hidden;
+}
+
+*::selection {
+  background-color: var(--sunflower-gold);
+}
+
+/* Header Styling */
+header {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 100;
+  padding: 12px 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  color: var(--text);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(-4px);
+}
+
+.location-info {
+  text-align: center;
+}
+
+#location-title {
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 2px;
+}
+
+.subtitle {
+  font-size: 12px;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: 1rem;
+}
+
+/* load */
+.load {
+  /* position the .center-box in the middle */
+  display: grid;
+  place-items: center;
+  grid-template-columns: auto auto auto;
+  height: 100vh;
+  /* Loading effect */
+  animation: load 500ms ease-in-out forwards;
+  filter: blur(30px);
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+@keyframes load {
+  to {
+    filter: blur(0px);
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 20px;
+  margin: 10px;
+  padding-bottom: 20px;
+  color: rgb(64, 64, 64);
+}
+
+/* all option Boxes */
+.button {
+  color: var(--white);
+  background-color: var(--regal-navy);
+  font-size: 20px;
+  /* top right bottom left */
+  padding: 15px 30px 15px 30px;
+  border-radius: 1rem;
+  border-width: 0;
+  margin: 40px 0px 0px 0px;
+  transition-duration: 500ms;
+}
+
+.button:hover {
+  cursor: pointer;
+  background-color: var(--sunflower-gold);
+  /* float effect when hovering */
+  transform: scale(1.04);
+  box-shadow: 0 25px 30px rgba(0, 0, 0, 0.3);
+  filter: brightness(1.1);
+}
+
+.map-option-box,
+.search-option-box,
+.free-look-option-box {
+  /* general attributes */
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-top: 5rem;
+  text-align: center;
+  /* transition */
+  transition: 500ms ease-in-out;
+  /* width and height */
+  width: 20rem;
+  height: 35rem;
+}
+
+.map-option-box:hover,
+.search-option-box:hover,
+.free-look-option-box:hover {
+  /* float effect when hovering */
+  transform: scale(1.04);
+  box-shadow: 0 25px 30px rgba(0, 0, 0, 0.3);
+  filter: brightness(1.1);
+}
+
+.map-option-image,
+.search-option-image {
+  width: 325px;
+  margin: 5px 0px 0px 0px;
+  transition: 500ms;
+  border-radius: 1rem;
+}
+
+.map-option-image:hover,
+.search-option-image:hover {
+  cursor: pointer;
+  /* float effect when hovering */
+  transform: scale(1.04);
+  box-shadow: 0 25px 30px rgba(0, 0, 0, 0.3);
+  filter: brightness(1.1);
+}
